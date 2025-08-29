@@ -1,0 +1,5 @@
+{
+  "name": "Tutorial Ranker",
+  "description": "An AI-powered tool to analyze and rank instructional materials based on clarity, completeness, and predicted success for any given task.",
+  "requestFramePermissions": []
+}
